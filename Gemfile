@@ -1,13 +1,22 @@
 source "https://rubygems.org"
 
 # Use local checkout of Rails
-gem "rails", path: "/Users/aaron/git/rails"
+gem "rails", github: "rails/rails"
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
 gem "propshaft"
 # Use sqlite3 as the database for Active Record
 gem "sqlite3", ">= 2.1"
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", ">= 7.1"
+
+# Use my fork of Puma which has H2 and H3 support
+gem "puma", github: "tenderlove/puma", branch: "openssl"
+
+# Kantan H2 and H3 implementation
+gem "kantan", github: "tenderlove/kantan"
+
+# OpenSSL bindings with QUIC support
+gem "openssl", github: "tenderlove/openssl", branch: "quic-api"
+
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
 gem "importmap-rails"
 # Hotwire's SPA-like page accelerator [https://turbo.hotwired.dev]
@@ -54,6 +63,7 @@ end
 group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
+  gem "localhost"
 end
 
 group :test do
