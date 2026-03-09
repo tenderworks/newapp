@@ -101,7 +101,7 @@ GIT
 
 GIT
   remote: https://github.com/tenderlove/kantan.git
-  revision: a9110f786c7522a27943f599a77fb49cac6c6cb0
+  revision: fcd5bca347be0222e6dbdbfaf997c42292cb369c
   specs:
     kantan (0.0.0)
 
