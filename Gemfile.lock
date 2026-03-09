@@ -107,7 +107,7 @@ GIT
 
 GIT
   remote: https://github.com/tenderlove/openssl.git
-  revision: 629ffb4abfc5082fd2d8c2b55e223fd3d6553304
+  revision: b6107170fb2f6c2571200550cf4cca7c9cef2209
   branch: quic-api
   specs:
     openssl (4.0.1)
